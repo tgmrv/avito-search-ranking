@@ -25,6 +25,7 @@ cd avito-search-ranking
 uv sync --locked
 uv run --locked python src/train.py
 uv run --locked python src/predict.py
+uv run python data/pack_submission.py submission.csv --candidates data/test.csv.gz --output submission-top10.txt
 ```
 
 `train.py` сохраняет обученную модель и TF-IDF-векторизаторы
