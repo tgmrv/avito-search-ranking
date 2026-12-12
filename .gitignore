@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+data/
+artifacts/
+catboost_info/
+submission.csv
+submission-top10.txt
