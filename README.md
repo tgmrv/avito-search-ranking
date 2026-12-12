@@ -16,7 +16,7 @@ git clone https://github.com/tgmrv/avito-search-ranking.git
 cd avito-search-ranking
 ```
 
-Создайте папку `data/` и поместите в неё файлы
+Поместите в папку `data/` файлы
 `train.csv.gz` и `test.csv.gz` из условия задания.
 
 Выполните из корня проекта:
